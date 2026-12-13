@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7fa">
+  <meta name="description" content="送给小企的一份生日祝福">
+  <title>小企，20岁生日快乐！</title>
+  <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
+  <link rel="stylesheet" href="style/style.css?v=20261213-layout-fix7">
+</head>
+
+<body>
+  <section class="intro" id="intro" aria-labelledby="intro-title">
+    <div class="intro-card">
+      <p class="intro-kicker">高露芯 · 专属生日页</p>
+      <h1 id="intro-title">小企，20岁生日快乐</h1>
+      <p>有一份祝福想给你，点开还有音乐。</p>
+      <button type="button" id="startExperience">开启这份祝福</button>
+      <small>建议打开声音，播放大约需要一分钟</small>
+    </div>
+  </section>
+
+  <audio id="birthdayMusic" src="audio/birthday.mp3" loop preload="auto"></audio>
+  <button type="button" class="music-toggle" id="musicToggle" aria-label="暂停音乐" hidden>音乐开</button>
+  <button type="button" class="next-animation" id="nextAnimation" aria-label="进入下一页" hidden>下一页 →</button>
+
+  <main class="container" aria-label="送给小企的生日祝福">
+    <div class="one">
+      <h1 class="one">
+        <span data-node-name="greeting">嗨，</span>
+        <span data-node-name="name">小企</span>
+      </h1>
+      <p class="two" data-node-name="greetingText">今天是你的20岁生日，先祝你生日快乐！</p>
+    </div>
+    <div class="three">
+      <p data-node-name="text1">新的一岁，也请继续闪闪发光呀。</p>
+    </div>
+    <div class="four">
+      <div class="text-box">
+        <p class="hbd-chatbox" data-node-name="textInChatBox">小企，20岁生日快乐！愿新的一岁平安、顺遂，常有开心事。</p>
+        <p class="fake-btn" data-node-name="sendButtonLabel">发送</p>
+      </div>
+    </div>
+    <div class="five">
+      <p class="idea-1" data-node-name="text2">选照片的时候，我真的认真挑了很久。</p>
+      <p class="idea-2" data-node-name="text3">最后为什么选了这张呢……</p>
+      <p class="idea-3">
+        <span data-node-name="text4">因为合适的库存实在有限</span>
+        <strong data-node-name="text4Adjective">先别打我</strong>。
+      </p>
+      <p class="idea-4" data-node-name="text5Entry">不过仔细一看，</p>
+      <p class="idea-5">
+        <span data-node-name="text5Content">自然、自在的小企也很好</span>
+        <span class="smiley" data-node-name="smiley">：）</span>
+      </p>
+      <p class="idea-6">
+        <span data-node-name="bigTextPart1">可</span>
+        <span data-node-name="bigTextPart2">爱</span>
+      </p>
+    </div>
+    <div class="six">
+      <div class="photo-frame">
+        <img src="img/xiaoqi.png" alt="小企的照片" class="lydia-dp" data-node-name="imagePath">
+      </div>
+      <div class="wish">
+        <h3 class="wish-hbd" data-node-name="wishHeading">20岁生日快乐，小企！</h3>
+        <h5 data-node-name="wishText">愿你学业顺利，生活舒心，想做的事都有好结果。</h5>
+      </div>
+    </div>
+    <div class="seven">
+      <div class="baloons">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon1.svg" alt=""><img src="img/ballon3.svg" alt="">
+        <img src="img/ballon1.svg" alt=""><img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt="">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt=""><img src="img/ballon1.svg" alt="">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt=""><img src="img/ballon1.svg" alt="">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt=""><img src="img/ballon1.svg" alt="">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt=""><img src="img/ballon1.svg" alt="">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt=""><img src="img/ballon1.svg" alt="">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt=""><img src="img/ballon1.svg" alt="">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt=""><img src="img/ballon1.svg" alt="">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt=""><img src="img/ballon1.svg" alt="">
+        <img src="img/ballon2.svg" alt=""><img src="img/ballon3.svg" alt=""><img src="img/ballon1.svg" alt="">
+      </div>
+    </div>
+    <div class="eight">
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" /></svg>
+    </div>
+    <div class="nine">
+      <section class="outro-step outro-age">
+        <p class="outro-kicker">HAPPY BIRTHDAY</p>
+        <h2 data-node-name="ageHeading">20岁，生日快乐</h2>
+        <p data-node-name="ageText">愿你在新的一岁里，依然保有热爱，也拥有更多选择和自由。</p>
+      </section>
+      <section class="outro-step outro-study">
+        <p class="outro-kicker">学业与未来</p>
+        <h2 data-node-name="studyHeading">关于学业和未来</h2>
+        <p data-node-name="studyText">先祝你学业顺利，认真走过的每一步，都能慢慢长成想要的结果。</p>
+        <p data-node-name="outroText">如果决定考研，就祝你目标明确、复习顺利，稳步上岸。若还在考虑，也不用急，按自己的节奏来。</p>
+      </section>
+      <section class="outro-step outro-signoff">
+        <p class="outro-kicker" data-node-name="signatureRole">你的好朋友</p>
+        <h2 data-node-name="signatureNickname">碳碳四键</h2>
+        <p class="signature-name" data-node-name="signatureName">刘云天</p>
+        <time data-node-name="signatureDate" datetime="2026-12-14">2026 年 12 月 14 日</time>
+        <button type="button" id="replay" data-node-name="replayText">再看一遍</button>
+      </section>
+    </div>
+    <div class="confetti" aria-hidden="true"></div>
+  </main>
+</body>
+
+<script src="script/vendor/TweenMax.min.js"></script>
+<script src="script/main.js?v=20261213-layout-fix7"></script>
+
+</html>
