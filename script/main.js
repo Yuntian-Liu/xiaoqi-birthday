@@ -40,6 +40,7 @@ const startExperience = () => {
   const musicToggle = document.getElementById("musicToggle");
   musicToggle.hidden = false;
   audio.volume = 0.45;
+  audio.load();
   audio.play().catch(() => {
     musicToggle.textContent = "开启音乐";
   });
@@ -392,6 +393,13 @@ const updateMusicButton = () => {
 };
 audio.addEventListener("play", updateMusicButton);
 audio.addEventListener("pause", updateMusicButton);
+audio.addEventListener("canplay", updateMusicButton);
+audio.addEventListener("waiting", () => {
+  musicToggle.textContent = "缓冲中…";
+});
+audio.addEventListener("error", () => {
+  musicToggle.textContent = "音乐加载失败";
+});
 musicToggle.addEventListener("click", () => {
   if (audio.paused) {
     audio.play().catch(() => {});

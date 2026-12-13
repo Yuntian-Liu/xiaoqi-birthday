@@ -8,7 +8,7 @@
   <meta name="description" content="送给小企的一份生日祝福">
   <title>小企，20岁生日快乐！</title>
   <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
-  <link rel="stylesheet" href="style/style.css?v=20261213-layout-fix7">
+  <link rel="stylesheet" href="style/style.css?v=20261214-mobile-opt1">
 </head>
 
 <body>
@@ -22,7 +22,7 @@
     </div>
   </section>
 
-  <audio id="birthdayMusic" src="audio/birthday.mp3" loop preload="auto"></audio>
+  <audio id="birthdayMusic" src="audio/birthday.mp3?v=96k" loop preload="metadata" playsinline aria-label="生日钢琴曲"></audio>
   <button type="button" class="music-toggle" id="musicToggle" aria-label="暂停音乐" hidden>音乐开</button>
   <button type="button" class="next-animation" id="nextAnimation" aria-label="进入下一页" hidden>下一页 →</button>
 
@@ -62,7 +62,7 @@
     </div>
     <div class="six">
       <div class="photo-frame">
-        <img src="img/xiaoqi.png" alt="小企的照片" class="lydia-dp" data-node-name="imagePath">
+        <img src="img/xiaoqi.webp" alt="小企的照片" class="lydia-dp" data-node-name="imagePath" loading="lazy" decoding="async">
       </div>
       <div class="wish">
         <h3 class="wish-hbd" data-node-name="wishHeading">20岁生日快乐，小企！</h3>
@@ -121,6 +121,6 @@
 </body>
 
 <script src="script/vendor/TweenMax.min.js"></script>
-<script src="script/main.js?v=20261213-layout-fix7"></script>
+<script src="script/main.js?v=20261214-mobile-opt1"></script>
 
 </html>
